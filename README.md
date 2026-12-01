@@ -5,8 +5,8 @@
 <h1>📊 GitHub Statistics</h1>
 <p align="left">
 <a href="https://github.com/radhityaoben/">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=radhityaoben&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=radhityaoben&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=RadhityaOben&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=catppuccin_mocha"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=RadhityaOben&layout=compact&langs_count=6&theme=catppuccin_mocha"/>
 </a>
 </p>
 
